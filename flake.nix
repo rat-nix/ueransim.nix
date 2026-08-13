@@ -47,9 +47,9 @@
                 };
               }
             ];
-            title = "Module Search of felbinger/ueransim.nix";
+            title = "Module Search of rat.nix/ueransim.nix";
             baseHref = "/ueransim.nix/";
-            urlPrefix = "https://github.com/felbinger/ueransim.nix/blob/main/";
+            urlPrefix = "https://github.com/rat-nix/ueransim.nix/blob/main/";
           };
         }
       );
